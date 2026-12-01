@@ -1,0 +1,11 @@
+﻿EmployeeID,EmployeeName,ManagerID,Department,JoiningDate,Salary
+(1,Rajesh Kumar,,Management,2018-01-10,150000
+(2,Neha Sharma,1,Sales,2020-03-15,90000
+(3,Amit Gupta,1,IT,2019-06-20,110000
+(4,Priyanka Singh,2,Sales,2022-01-12,65000
+(5,Vikas Patel,2,Sales,2021-09-18,70000
+(6,Rohit Jain,3,IT,2023-02-05,60000
+(7,Anjali Verma,3,IT,2022-11-10,62000
+(8,Karan Mehta,1,HR,2021-05-25,80000
+(9,Sneha Kapoor,8,HR,2024-01-05,50000
+(10,Arjun Malhotra,3,IT,2024-04-15,55000
